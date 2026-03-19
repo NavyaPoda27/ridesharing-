@@ -1,0 +1,40 @@
+###login
+POST http://127.0.0.1:8000/api/users/login/
+Content-Type: application/json
+
+{
+  "username": "Navyapoda",
+  "password": "Navyapoda"
+}
+
+###create profile
+POST http://127.0.0.1:8000/api/users/profile/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcyMTg5Mzc3LCJpYXQiOjE3NzIxODU3NzgsImp0aSI6IjYxNmNjYjY2YjdlODQ1NmFhNjRjMDRlZTUwNzE0NmViIiwidXNlcl9pZCI6IjMifQ.jvquRs8TPCU6fkAEII6MCUowZA7pNH8YOujy-r29Kio
+
+{
+  "college_email": "23b01a12e2@svecw.edu.in",
+  "bike_name": "Activa",
+  "mileage": 45
+}
+### CREATE RIDE
+
+### CREATE RIDE
+POST http://127.0.0.1:8000/api/rides/create/
+Content-Type: application/json
+Authorization: Bearer YOUR_ACCESS_TOKEN
+
+{
+ "source_name": "SVECW",
+ "source_lat": 16.544,
+ "source_lng": 81.523,
+
+ "destination_name": "Bus Stand",
+ "destination_lat": 16.545,
+ "destination_lng": 81.522,
+
+ "distance": 5,
+
+ "available_seats": 3,
+ "petrol_price": 110
+}
